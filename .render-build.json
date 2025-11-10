@@ -1,0 +1,7 @@
+{
+  "buildCommand": "npm install && npm run build",
+  "startCommand": "npx serve -s dist",
+  "env": {
+    "NODE_VERSION": "20.11.0"
+  }
+}
