@@ -5,7 +5,8 @@
   "private": true,
   "scripts": {
     "dev": "vite",
-    "build": "npx vite build",
+    "build": "npm rebuild vite && npx vite build",
+
     "preview": "vite preview"
   },
   "dependencies": {
